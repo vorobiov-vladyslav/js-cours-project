@@ -39,8 +39,9 @@
   --font-size-xl: 20px;
   --font-size-2xl: 24px;
   --font-size-3xl: 28px;
-  --font-size-4xl: 38px;
-  --font-size-5xl: 48px;
+  --font-size-4xl: 44px;
+  --font-size-5xl: 56px;
+  --font-size-6xl: 74px;
 
   /* Line heights */
   --line-height-tight: 1;

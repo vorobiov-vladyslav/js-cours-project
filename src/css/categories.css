@@ -29,7 +29,7 @@
   height: 225px;
   padding: var(--spacing-md);
   border: none;
-  border-radius: var(--radius-xl);
+  border-radius: var(--radius-md);
   overflow: hidden;
   cursor: pointer;
   background-size: cover;
@@ -69,7 +69,7 @@
 @media screen and (min-width: 768px) {
   .categories__list {
     grid-template-columns: repeat(3, 1fr);
-    gap: 16px 16px;
+    gap: 15px;
   }
 
   .category-card {
@@ -84,7 +84,7 @@
 /* Desktop */
 @media screen and (min-width: 1440px) {
   .categories__list {
-    gap: 16px 16px;
+    gap: 15px;
   }
 
   .category-card {

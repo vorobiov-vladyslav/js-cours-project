@@ -4,24 +4,30 @@
   |============================
 */
 
+/* Page has LIGHT background (opposite of current) */
 .favorites-page {
-  background-color: var(--color-bg-dark);
+  background-color: var(--color-bg-light);
 }
 
 .favorites-page .header {
-  background-color: var(--color-bg-dark);
+  background-color: var(--color-bg-light);
 }
 
 .favorites-page .header__nav-link {
   color: var(--color-text-light);
 }
 
-.favorites-page .header__burger-icon {
-  stroke: var(--color-text-light);
+.favorites-page .header__nav-link.is-active {
+  color: var(--color-text-primary);
 }
 
+.favorites-page .header__burger-icon {
+  stroke: var(--color-text-primary);
+}
+
+/* Footer stays the same (dark) */
 .favorites-page .footer {
-  background-color: var(--color-bg-light);
+  background-color: var(--color-bg-dark);
 }
 
 .favorites {
@@ -30,10 +36,11 @@
 }
 
 .favorites__title {
-  font-size: var(--font-size-xl);
-  font-weight: var(--font-weight-bold);
-  line-height: var(--line-height-tight);
-  color: var(--color-text-light);
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.09;
+  letter-spacing: -0.88px;
+  color: var(--color-text-primary);
   margin-bottom: var(--spacing-xl);
 }
 
@@ -43,8 +50,11 @@
   gap: var(--spacing-lg);
 }
 
-/* On mobile, quote shows first */
-.favorites__quote-wrapper {
+/* Sidebar (Quote + blocks) - shows FIRST on mobile */
+.favorites__sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
   order: -1;
 }
 
@@ -62,7 +72,7 @@
 .favorites__empty {
   text-align: center;
   padding: var(--spacing-2xl);
-  color: var(--color-text-muted-light);
+  color: var(--color-text-muted);
 }
 
 .favorites__empty p {
@@ -71,51 +81,137 @@
   line-height: var(--line-height-loose);
 }
 
+/* Quote block on favorites - DARK background */
 .favorites-page .quote-block {
-  background-color: var(--color-bg-light);
-  color: var(--color-text-primary);
+  background-color: var(--color-bg-dark);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2xl);
+  position: relative;
+}
+
+.favorites-page .quote-block__header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
 }
 
 .favorites-page .quote-block__title {
-  color: var(--color-text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.33;
+  color: var(--color-text-light);
 }
 
 .favorites-page .quote-block__text {
-  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-muted-light);
 }
 
 .favorites-page .quote-block__author {
-  color: var(--color-text-primary);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-light);
+  padding-left: 50px;
+  margin-top: var(--spacing-md);
 }
 
 .favorites-page .quote-block__icon {
-  fill: var(--color-text-primary);
+  fill: var(--color-text-light);
 }
 
-/* Exercise card styles for favorites page */
+.favorites-page .quote-block__commas {
+  position: absolute;
+  top: var(--spacing-2xl);
+  right: var(--spacing-2xl);
+  width: 24px;
+  height: 24px;
+  fill: var(--color-text-light);
+}
+
+/* Daily norm block - WHITE background */
+.favorites__daily-block {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.favorites__daily-icon {
+  width: 20px;
+  height: 20px;
+  fill: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.favorites__daily-value {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.33;
+  color: var(--color-text-primary);
+}
+
+.favorites__daily-label {
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-muted);
+}
+
+/* Image block */
+.favorites__image-block {
+  width: 100%;
+  height: 141px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.favorites__image-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Exercise card styles for favorites page - WHITE background */
 .favorites-page .exercise-card {
-  background-color: rgba(244, 244, 244, 0.05);
-  border-color: rgba(244, 244, 244, 0.2);
+  background-color: var(--color-white);
+  border: none;
+  border-radius: 15px;
+}
+
+.favorites-page .exercise-card__badge {
+  background-color: transparent;
+  border: 1px solid var(--color-text-primary);
+  color: var(--color-text-primary);
 }
 
 .favorites-page .exercise-card__title {
-  color: var(--color-text-light);
+  color: var(--color-text-primary);
 }
 
 .favorites-page .exercise-card__meta-label {
-  color: rgba(244, 244, 244, 0.4);
+  color: rgba(36, 36, 36, 0.4);
 }
 
 .favorites-page .exercise-card__meta-value {
-  color: var(--color-text-light);
+  color: var(--color-text-primary);
+}
+
+.favorites-page .exercise-card__start {
+  color: var(--color-text-primary);
+}
+
+.favorites-page .exercise-card__start-icon {
+  stroke: var(--color-text-primary);
 }
 
 .exercise-card__delete {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  width: 16px;
+  height: 16px;
   background: transparent;
   border: none;
   cursor: pointer;
@@ -126,8 +222,8 @@
   opacity: 0.7;
 }
 
-.exercise-card__delete-icon {
-  stroke: var(--color-text-light);
+.favorites-page .exercise-card__delete-icon {
+  stroke: var(--color-text-primary);
 }
 
 /* Tablet styles */
@@ -137,27 +233,35 @@
   }
 
   .favorites__title {
-    font-size: var(--font-size-2xl);
     margin-bottom: var(--spacing-2xl);
   }
 
   .favorites__content {
     display: grid;
-    grid-template-columns: 1fr 312px;
+    grid-template-columns: 312px 1fr;
     gap: var(--spacing-lg);
     align-items: start;
   }
 
-  .favorites__main {
+  /* Sidebar on LEFT (order 1) */
+  .favorites__sidebar {
     order: 1;
   }
 
-  .favorites__quote-wrapper {
+  /* Cards on RIGHT (order 2) */
+  .favorites__main {
     order: 2;
   }
 
   .favorites__list {
     grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  /* Sidebar blocks layout */
+  .favorites__sidebar-blocks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: var(--spacing-lg);
   }
 }
@@ -168,11 +272,27 @@
     padding: 80px 0 120px;
   }
 
-  .favorites__list {
-    grid-template-columns: repeat(3, 1fr);
+  .favorites__content {
+    grid-template-columns: 494px 1fr;
+    gap: 32px;
   }
 
-  .favorites__content {
-    grid-template-columns: 1fr 444px;
+  .favorites__list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 16px;
+  }
+
+  .favorites-page .quote-block {
+    height: 230px;
+  }
+
+  .favorites__sidebar-blocks {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .favorites__daily-block,
+  .favorites__image-block {
+    height: 141px;
   }
 }

@@ -72,16 +72,17 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  min-width: 32px;
+  min-width: 36px;
   height: 32px;
-  padding: 0 8px;
-  font-size: var(--font-size-lg);
-  font-weight: var(--font-weight-bold);
-  line-height: 1;
-  color: var(--color-text-muted);
+  padding: 0 12px;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.33;
+  letter-spacing: 0.96px;
+  color: var(--color-pagination-inactive);
   background: transparent;
   border: 1px solid transparent;
-  border-radius: 50%;
+  border-radius: var(--radius-pagination);
   cursor: pointer;
   transition: color var(--transition-base), border-color var(--transition-base);
 }

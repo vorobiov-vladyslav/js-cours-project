@@ -23,9 +23,46 @@
         <div class="container">
           <h1 class="favorites__title">Favorites</h1>
 
-          <!-- Content Grid: List + Quote Sidebar -->
+          <!-- Content Grid: Sidebar LEFT + Cards RIGHT -->
           <div class="favorites__content">
-            <!-- Main area: list + empty state -->
+            <!-- Sidebar: Quote + Daily Norm + Image (LEFT side) -->
+            <div class="favorites__sidebar">
+              <div class="quote-block" id="quote-block">
+                <div class="quote-block__header">
+                  <svg class="quote-block__icon" width="32" height="32">
+                    <use href="./img/icons.svg#icon-run"></use>
+                  </svg>
+                  <div class="quote-block__content">
+                    <h3 class="quote-block__title">Quote of the day</h3>
+                    <blockquote class="quote-block__text" id="quote-text">
+                      <!-- Quote loaded via JS -->
+                    </blockquote>
+                  </div>
+                </div>
+                <p class="quote-block__author" id="quote-author">
+                  <!-- Author loaded via JS -->
+                </p>
+                <svg class="quote-block__commas" width="24" height="24">
+                  <use href="./img/icons.svg#icon-commas"></use>
+                </svg>
+              </div>
+
+              <!-- Sidebar blocks: Daily Norm + Image -->
+              <div class="favorites__sidebar-blocks">
+                <div class="favorites__daily-block">
+                  <svg class="favorites__daily-icon" width="20" height="20">
+                    <use href="./img/icons.svg#icon-food"></use>
+                  </svg>
+                  <span class="favorites__daily-value">110 min</span>
+                  <span class="favorites__daily-label">Daily norm of sports</span>
+                </div>
+                <div class="favorites__image-block">
+                  <img src="./img/hero/hero-secondary.png" alt="Women working out" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Main area: list + empty state (RIGHT side) -->
             <div class="favorites__main">
               <ul class="favorites__list" id="favorites-list">
                 <!-- Favorites loaded via JS -->
@@ -41,21 +78,6 @@
                   It appears that you haven't added any exercises to your favorites yet. To get
                   started, you can add exercises that you like to your favorites for easier access
                   in the future.
-                </p>
-              </div>
-            </div>
-
-            <!-- Sidebar: Quote Block -->
-            <div class="favorites__quote-wrapper">
-              <div class="quote-block" id="quote-block">
-                <svg class="quote-block__icon" width="24" height="24">
-                  <use href="./img/icons.svg#icon-quote"></use>
-                </svg>
-                <blockquote class="quote-block__text" id="quote-text">
-                  <!-- Quote loaded via JS -->
-                </blockquote>
-                <p class="quote-block__author" id="quote-author">
-                  <!-- Author loaded via JS -->
                 </p>
               </div>
             </div>
