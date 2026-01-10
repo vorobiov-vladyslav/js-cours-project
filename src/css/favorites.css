@@ -1,0 +1,178 @@
+/**
+  |============================
+  | Favorites Page
+  |============================
+*/
+
+.favorites-page {
+  background-color: var(--color-bg-dark);
+}
+
+.favorites-page .header {
+  background-color: var(--color-bg-dark);
+}
+
+.favorites-page .header__nav-link {
+  color: var(--color-text-light);
+}
+
+.favorites-page .header__burger-icon {
+  stroke: var(--color-text-light);
+}
+
+.favorites-page .footer {
+  background-color: var(--color-bg-light);
+}
+
+.favorites {
+  padding: 64px 0 80px;
+  min-height: calc(100vh - 200px);
+}
+
+.favorites__title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-xl);
+}
+
+.favorites__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* On mobile, quote shows first */
+.favorites__quote-wrapper {
+  order: -1;
+}
+
+.favorites__main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.favorites__list {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.favorites__empty {
+  text-align: center;
+  padding: var(--spacing-2xl);
+  color: var(--color-text-muted-light);
+}
+
+.favorites__empty p {
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: var(--line-height-loose);
+}
+
+.favorites-page .quote-block {
+  background-color: var(--color-bg-light);
+  color: var(--color-text-primary);
+}
+
+.favorites-page .quote-block__title {
+  color: var(--color-text-primary);
+}
+
+.favorites-page .quote-block__text {
+  color: var(--color-text-muted);
+}
+
+.favorites-page .quote-block__author {
+  color: var(--color-text-primary);
+}
+
+.favorites-page .quote-block__icon {
+  fill: var(--color-text-primary);
+}
+
+/* Exercise card styles for favorites page */
+.favorites-page .exercise-card {
+  background-color: rgba(244, 244, 244, 0.05);
+  border-color: rgba(244, 244, 244, 0.2);
+}
+
+.favorites-page .exercise-card__title {
+  color: var(--color-text-light);
+}
+
+.favorites-page .exercise-card__meta-label {
+  color: rgba(244, 244, 244, 0.4);
+}
+
+.favorites-page .exercise-card__meta-value {
+  color: var(--color-text-light);
+}
+
+.exercise-card__delete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: opacity var(--transition-base);
+}
+
+.exercise-card__delete:hover {
+  opacity: 0.7;
+}
+
+.exercise-card__delete-icon {
+  stroke: var(--color-text-light);
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+  .favorites {
+    padding: 72px 0 96px;
+  }
+
+  .favorites__title {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--spacing-2xl);
+  }
+
+  .favorites__content {
+    display: grid;
+    grid-template-columns: 1fr 312px;
+    gap: var(--spacing-lg);
+    align-items: start;
+  }
+
+  .favorites__main {
+    order: 1;
+  }
+
+  .favorites__quote-wrapper {
+    order: 2;
+  }
+
+  .favorites__list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+  }
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1440px) {
+  .favorites {
+    padding: 80px 0 120px;
+  }
+
+  .favorites__list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .favorites__content {
+    grid-template-columns: 1fr 444px;
+  }
+}

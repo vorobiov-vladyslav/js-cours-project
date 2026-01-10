@@ -1,15 +1,84 @@
 <footer class="footer">
   <div class="container">
-    <p class="footer-desc">
-      Made with ✨ by
-      <a
-        class="footer-link"
-        href="https://goit.global/ua/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT team
-      </a>
-    </p>
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="footer__logo" href="./index.html" aria-label="Your Energy - Home">
+          <svg class="footer__logo-icon" width="132" height="24">
+            <use href="./img/icons.svg#icon-logo"></use>
+          </svg>
+        </a>
+
+        <ul class="footer__socials">
+          <li>
+            <a
+              class="footer__social-link"
+              href="https://www.facebook.com/goITclub/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit GoIT Facebook page"
+            >
+              <svg class="footer__social-icon" width="24" height="24">
+                <use href="./img/icons.svg#icon-facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              class="footer__social-link"
+              href="https://www.instagram.com/goitclub/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit GoIT Instagram page"
+            >
+              <svg class="footer__social-icon" width="24" height="24">
+                <use href="./img/icons.svg#icon-instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              class="footer__social-link"
+              href="https://www.youtube.com/c/GoIT"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit GoIT YouTube channel"
+            >
+              <svg class="footer__social-icon" width="24" height="24">
+                <use href="./img/icons.svg#icon-youtube"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <p class="footer__slogan">
+        Transforming your <em>body</em> shape with us
+      </p>
+
+      <div class="footer__subscribe">
+        <p class="footer__subscribe-title">Subscribe and learn about new exercises!</p>
+        <form class="footer__form" id="subscribe-form" novalidate>
+          <input
+            class="footer__input"
+            type="email"
+            name="email"
+            placeholder="Email"
+            autocomplete="email"
+            required
+          />
+          <button class="footer__btn" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copyright">Your Energy. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Privacy Policy</a>
+        <span>/</span>
+        <a href="#">Terms of Service</a>
+      </div>
+      <p class="footer__year">&copy;2023</p>
+    </div>
   </div>
 </footer>

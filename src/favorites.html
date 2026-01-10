@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Energy - Favorites</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body class="favorites-page">
+    <load src="./partials/header.html" />
+    <load src="./partials/mobile-menu.html" />
+
+    <main>
+      <!-- Favorites Section -->
+      <section class="favorites">
+        <div class="container">
+          <h1 class="favorites__title">Favorites</h1>
+
+          <!-- Content Grid: List + Quote Sidebar -->
+          <div class="favorites__content">
+            <!-- Main area: list + empty state -->
+            <div class="favorites__main">
+              <ul class="favorites__list" id="favorites-list">
+                <!-- Favorites loaded via JS -->
+              </ul>
+
+              <div class="loader-inline" id="favorites-loader" hidden>
+                <div class="loader__spinner"></div>
+              </div>
+
+              <!-- Empty State -->
+              <div class="favorites__empty" id="favorites-empty" hidden>
+                <p>
+                  It appears that you haven't added any exercises to your favorites yet. To get
+                  started, you can add exercises that you like to your favorites for easier access
+                  in the future.
+                </p>
+              </div>
+            </div>
+
+            <!-- Sidebar: Quote Block -->
+            <div class="favorites__quote-wrapper">
+              <div class="quote-block" id="quote-block">
+                <svg class="quote-block__icon" width="24" height="24">
+                  <use href="./img/icons.svg#icon-quote"></use>
+                </svg>
+                <blockquote class="quote-block__text" id="quote-text">
+                  <!-- Quote loaded via JS -->
+                </blockquote>
+                <p class="quote-block__author" id="quote-author">
+                  <!-- Author loaded via JS -->
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagination -->
+          <div class="pagination" id="pagination" hidden>
+            <button class="pagination__btn pagination__prev" type="button" aria-label="Previous page" disabled>
+              <svg class="pagination__arrow-icon" width="16" height="16">
+                <use href="./img/icons.svg#icon-arrow-left"></use>
+              </svg>
+            </button>
+            <ul class="pagination__list" id="pagination-list">
+              <!-- Page numbers loaded via JS -->
+            </ul>
+            <button class="pagination__btn pagination__next" type="button" aria-label="Next page">
+              <svg class="pagination__arrow-icon" width="16" height="16">
+                <use href="./img/icons.svg#icon-arrow"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <load src="./partials/footer.html" />
+
+    <!-- Exercise Modal -->
+    <div class="modal-backdrop" id="exercise-modal-backdrop" hidden>
+      <div class="modal exercise-modal" id="exercise-modal" role="dialog" aria-modal="true">
+        <button class="modal__close" type="button" aria-label="Close modal" data-modal-close>
+          <svg class="modal__close-icon" width="14" height="14">
+            <use href="./img/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+
+        <div class="exercise-modal__content">
+          <div class="exercise-modal__image">
+            <img id="exercise-modal-gif" src="" alt="Exercise animation" />
+          </div>
+
+          <div class="exercise-modal__info">
+            <h3 class="exercise-modal__title" id="exercise-modal-title"></h3>
+
+            <div class="exercise-modal__rating">
+              <span class="exercise-modal__rating-value" id="exercise-modal-rating"></span>
+              <div class="exercise-modal__stars" id="exercise-modal-stars">
+                <!-- Stars loaded via JS -->
+              </div>
+            </div>
+
+            <ul class="exercise-modal__details">
+              <li class="exercise-modal__detail">
+                <span class="exercise-modal__detail-label">Target</span>
+                <span class="exercise-modal__detail-value" id="exercise-modal-target"></span>
+              </li>
+              <li class="exercise-modal__detail">
+                <span class="exercise-modal__detail-label">Body Part</span>
+                <span class="exercise-modal__detail-value" id="exercise-modal-bodypart"></span>
+              </li>
+              <li class="exercise-modal__detail">
+                <span class="exercise-modal__detail-label">Equipment</span>
+                <span class="exercise-modal__detail-value" id="exercise-modal-equipment"></span>
+              </li>
+              <li class="exercise-modal__detail">
+                <span class="exercise-modal__detail-label">Popular</span>
+                <span class="exercise-modal__detail-value" id="exercise-modal-popular"></span>
+              </li>
+              <li class="exercise-modal__detail">
+                <span class="exercise-modal__detail-label">Burned Сalories</span>
+                <span class="exercise-modal__detail-value" id="exercise-modal-calories"></span>
+              </li>
+            </ul>
+
+            <p class="exercise-modal__description" id="exercise-modal-description"></p>
+
+            <div class="exercise-modal__actions">
+              <button class="exercise-modal__btn exercise-modal__btn--favorite" type="button" id="exercise-modal-favorite">
+                Remove from favorites
+                <svg class="exercise-modal__btn-icon" width="20" height="20">
+                  <use href="./img/icons.svg#icon-trash"></use>
+                </svg>
+              </button>
+              <button class="exercise-modal__btn exercise-modal__btn--rating" type="button" id="exercise-modal-rating-btn">
+                Give a rating
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rating Modal -->
+    <div class="modal-backdrop" id="rating-modal-backdrop" hidden>
+      <div class="modal rating-modal" id="rating-modal" role="dialog" aria-modal="true">
+        <button class="modal__close" type="button" aria-label="Close modal" data-modal-close>
+          <svg class="modal__close-icon" width="14" height="14">
+            <use href="./img/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+
+        <div class="rating-modal__content">
+          <h3 class="rating-modal__title">Rating</h3>
+
+          <div class="rating-modal__value">
+            <span id="rating-modal-value">0.0</span>
+          </div>
+
+          <div class="rating-modal__stars" id="rating-modal-stars">
+            <button class="rating-modal__star" type="button" data-rating="1" aria-label="Rate 1 star">
+              <svg width="24" height="24">
+                <use href="./img/icons.svg#icon-star-empty"></use>
+              </svg>
+            </button>
+            <button class="rating-modal__star" type="button" data-rating="2" aria-label="Rate 2 stars">
+              <svg width="24" height="24">
+                <use href="./img/icons.svg#icon-star-empty"></use>
+              </svg>
+            </button>
+            <button class="rating-modal__star" type="button" data-rating="3" aria-label="Rate 3 stars">
+              <svg width="24" height="24">
+                <use href="./img/icons.svg#icon-star-empty"></use>
+              </svg>
+            </button>
+            <button class="rating-modal__star" type="button" data-rating="4" aria-label="Rate 4 stars">
+              <svg width="24" height="24">
+                <use href="./img/icons.svg#icon-star-empty"></use>
+              </svg>
+            </button>
+            <button class="rating-modal__star" type="button" data-rating="5" aria-label="Rate 5 stars">
+              <svg width="24" height="24">
+                <use href="./img/icons.svg#icon-star-empty"></use>
+              </svg>
+            </button>
+          </div>
+
+          <form class="rating-modal__form" id="rating-form">
+            <input type="hidden" name="exerciseId" id="rating-exercise-id" />
+            <input type="hidden" name="rate" id="rating-rate-value" value="0" />
+            <div class="rating-modal__field">
+              <input
+                class="rating-modal__input"
+                type="email"
+                name="email"
+                placeholder="Email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="rating-modal__field">
+              <textarea
+                class="rating-modal__textarea"
+                name="review"
+                placeholder="Your comment"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+            <button class="rating-modal__submit" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/favorites.js"></script>
+  </body>
+</html>

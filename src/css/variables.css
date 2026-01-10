@@ -1,0 +1,94 @@
+/**
+  |============================
+  | Design Tokens / CSS Variables
+  |============================
+*/
+
+:root {
+  /* Colors */
+  --color-bg-light: #f4f4f4;
+  --color-bg-dark: #242424;
+  --color-text-primary: #242424;
+  --color-text-light: #f4f4f4;
+  --color-text-muted: rgba(36, 36, 36, 0.6);
+  --color-text-muted-light: rgba(244, 244, 244, 0.6);
+  --color-text-muted-lighter: rgba(244, 244, 244, 0.4);
+  --color-border-light: rgba(244, 244, 244, 0.2);
+  --color-border-dark: #242424;
+  --color-star: #eea10c;
+  --color-overlay: rgba(17, 17, 17, 0.5);
+  --color-pagination-inactive: #d4d4d4;
+  --color-copyright: #c6cdd1;
+  --color-white: #ffffff;
+  --color-error: #e74c3c;
+  --color-success: #27ae60;
+
+  /* Typography */
+  --font-family: 'DM Sans', sans-serif;
+
+  /* Font weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* Font sizes */
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 28px;
+  --font-size-4xl: 38px;
+  --font-size-5xl: 48px;
+
+  /* Line heights */
+  --line-height-tight: 1;
+  --line-height-snug: 1.14;
+  --line-height-normal: 1.28;
+  --line-height-relaxed: 1.5;
+  --line-height-loose: 1.75;
+
+  /* Border radius */
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 30px;
+  --radius-full: 60px;
+  --radius-pagination: 18px;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 40px;
+  --spacing-3xl: 64px;
+
+  /* Container */
+  --container-padding-mobile: 20px;
+  --container-padding-tablet: 32px;
+  --container-padding-desktop: 32px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Z-index */
+  --z-header: 100;
+  --z-mobile-menu: 200;
+  --z-modal-backdrop: 300;
+  --z-modal: 400;
+  --z-notification: 500;
+
+  /* Shadows */
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.1);
+  --shadow-modal: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Breakpoint variables for reference (use in media queries) */
+/* Mobile: 375px */
+/* Tablet: 768px */
+/* Desktop: 1440px */
