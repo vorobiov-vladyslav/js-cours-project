@@ -107,61 +107,62 @@
 
     <!-- Exercise Modal -->
     <div class="modal-backdrop" id="exercise-modal-backdrop" hidden>
-      <div class="modal exercise-modal" id="exercise-modal" role="dialog" aria-modal="true">
+      <div class="modal modal-exercise" id="exercise-modal" role="dialog" aria-modal="true">
         <button class="modal__close" type="button" aria-label="Close modal" data-modal-close>
           <svg class="modal__close-icon" width="14" height="14">
             <use href="./img/icons.svg#icon-close"></use>
           </svg>
         </button>
 
-        <div class="exercise-modal__content">
-          <div class="exercise-modal__image">
-            <img id="exercise-modal-gif" src="" alt="Exercise animation" />
+        <div class="modal-exercise__content">
+          <div class="modal-exercise__media">
+            <img class="modal-exercise__gif" id="exercise-modal-gif" src="" alt="Exercise animation" />
           </div>
 
-          <div class="exercise-modal__info">
-            <h3 class="exercise-modal__title" id="exercise-modal-title"></h3>
-
-            <div class="exercise-modal__rating">
-              <span class="exercise-modal__rating-value" id="exercise-modal-rating"></span>
-              <div class="exercise-modal__stars" id="exercise-modal-stars">
-                <!-- Stars loaded via JS -->
+          <div class="modal-exercise__body">
+            <div class="modal-exercise__header">
+              <h3 class="modal-exercise__title" id="exercise-modal-title"></h3>
+              <div class="modal-exercise__rating">
+                <span class="modal-exercise__rating-value" id="exercise-modal-rating"></span>
+                <div class="modal-exercise__stars" id="exercise-modal-stars">
+                  <!-- Stars loaded via JS -->
+                </div>
               </div>
             </div>
 
-            <ul class="exercise-modal__details">
-              <li class="exercise-modal__detail">
-                <span class="exercise-modal__detail-label">Target</span>
-                <span class="exercise-modal__detail-value" id="exercise-modal-target"></span>
-              </li>
-              <li class="exercise-modal__detail">
-                <span class="exercise-modal__detail-label">Body Part</span>
-                <span class="exercise-modal__detail-value" id="exercise-modal-bodypart"></span>
-              </li>
-              <li class="exercise-modal__detail">
-                <span class="exercise-modal__detail-label">Equipment</span>
-                <span class="exercise-modal__detail-value" id="exercise-modal-equipment"></span>
-              </li>
-              <li class="exercise-modal__detail">
-                <span class="exercise-modal__detail-label">Popular</span>
-                <span class="exercise-modal__detail-value" id="exercise-modal-popular"></span>
-              </li>
-              <li class="exercise-modal__detail">
-                <span class="exercise-modal__detail-label">Burned Сalories</span>
-                <span class="exercise-modal__detail-value" id="exercise-modal-calories"></span>
-              </li>
-            </ul>
+            <div class="modal-exercise__info">
+              <div class="modal-exercise__info-item">
+                <span class="modal-exercise__info-label">Target</span>
+                <span class="modal-exercise__info-value" id="exercise-modal-target"></span>
+              </div>
+              <div class="modal-exercise__info-item">
+                <span class="modal-exercise__info-label">Body Part</span>
+                <span class="modal-exercise__info-value" id="exercise-modal-bodypart"></span>
+              </div>
+              <div class="modal-exercise__info-item">
+                <span class="modal-exercise__info-label">Equipment</span>
+                <span class="modal-exercise__info-value" id="exercise-modal-equipment"></span>
+              </div>
+              <div class="modal-exercise__info-item">
+                <span class="modal-exercise__info-label">Popular</span>
+                <span class="modal-exercise__info-value" id="exercise-modal-popular"></span>
+              </div>
+              <div class="modal-exercise__info-item">
+                <span class="modal-exercise__info-label">Burned Calories</span>
+                <span class="modal-exercise__info-value" id="exercise-modal-calories"></span>
+              </div>
+            </div>
 
-            <p class="exercise-modal__description" id="exercise-modal-description"></p>
+            <p class="modal-exercise__description" id="exercise-modal-description"></p>
 
-            <div class="exercise-modal__actions">
-              <button class="exercise-modal__btn exercise-modal__btn--favorite" type="button" id="exercise-modal-favorite">
+            <div class="modal-exercise__actions">
+              <button class="modal-exercise__btn modal-exercise__btn--primary" type="button" id="exercise-modal-favorite">
                 Remove from favorites
-                <svg class="exercise-modal__btn-icon" width="20" height="20">
+                <svg class="modal-exercise__btn-icon" width="20" height="20">
                   <use href="./img/icons.svg#icon-trash"></use>
                 </svg>
               </button>
-              <button class="exercise-modal__btn exercise-modal__btn--rating" type="button" id="exercise-modal-rating-btn">
+              <button class="modal-exercise__btn modal-exercise__btn--secondary" type="button" id="exercise-modal-rating-btn">
                 Give a rating
               </button>
             </div>

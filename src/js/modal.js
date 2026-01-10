@@ -345,7 +345,7 @@ function updateFavoriteButton(exerciseId) {
   if (isFav) {
     btn.innerHTML = `
       Remove from favorites
-      <svg class="exercise-modal__btn-icon" width="20" height="20">
+      <svg class="modal-exercise__btn-icon" width="20" height="20">
         <use href="./img/icons.svg#icon-heart-filled"></use>
       </svg>
     `;
@@ -353,7 +353,7 @@ function updateFavoriteButton(exerciseId) {
   } else {
     btn.innerHTML = `
       Add to favorites
-      <svg class="exercise-modal__btn-icon" width="20" height="20">
+      <svg class="modal-exercise__btn-icon" width="20" height="20">
         <use href="./img/icons.svg#icon-heart"></use>
       </svg>
     `;
@@ -378,7 +378,7 @@ function renderStars(container, rating) {
   // Full stars
   for (let i = 0; i < fullStars; i++) {
     html += `
-      <svg class="exercise-modal__star" width="14" height="14">
+      <svg class="modal-exercise__star" width="14" height="14">
         <use href="./img/icons.svg#icon-star-filled"></use>
       </svg>
     `;
@@ -387,7 +387,7 @@ function renderStars(container, rating) {
   // Half star (we'll just use empty for simplicity)
   if (hasHalfStar) {
     html += `
-      <svg class="exercise-modal__star" width="14" height="14">
+      <svg class="modal-exercise__star" width="14" height="14">
         <use href="./img/icons.svg#icon-star-filled"></use>
       </svg>
     `;
@@ -396,7 +396,7 @@ function renderStars(container, rating) {
   // Empty stars
   for (let i = 0; i < emptyStars; i++) {
     html += `
-      <svg class="exercise-modal__star" width="14" height="14">
+      <svg class="modal-exercise__star" width="14" height="14">
         <use href="./img/icons.svg#icon-star-empty"></use>
       </svg>
     `;
