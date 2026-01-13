@@ -103,3 +103,18 @@
   color: var(--color-text-muted);
   padding: 0 4px;
 }
+
+/* Double arrow for first/last buttons */
+.pagination__arrow-double {
+  width: 12px;
+  height: 12px;
+}
+
+.pagination__arrow-double--second {
+  margin-left: -4px;
+}
+
+.pagination__first,
+.pagination__last {
+  gap: 0;
+}

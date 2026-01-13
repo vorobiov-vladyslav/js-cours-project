@@ -18,28 +18,39 @@ export function renderPagination({ container, currentPage, totalPages, onPageCha
 
   container.hidden = false;
 
+  const firstBtn = container.querySelector('.pagination__first');
   const prevBtn = container.querySelector('.pagination__prev');
   const nextBtn = container.querySelector('.pagination__next');
+  const lastBtn = container.querySelector('.pagination__last');
   const listContainer = container.querySelector('.pagination__list');
 
   if (!prevBtn || !nextBtn || !listContainer) {
     return;
   }
 
-  // Update prev/next button states
-  prevBtn.disabled = currentPage <= 1;
-  nextBtn.disabled = currentPage >= totalPages;
+  // Update button states
+  const isFirstPage = currentPage <= 1;
+  const isLastPage = currentPage >= totalPages;
+
+  if (firstBtn) firstBtn.disabled = isFirstPage;
+  prevBtn.disabled = isFirstPage;
+  nextBtn.disabled = isLastPage;
+  if (lastBtn) lastBtn.disabled = isLastPage;
 
   // Generate page numbers
   const pages = generatePageNumbers(currentPage, totalPages);
 
   // Remove old event listeners by cloning elements
+  const newFirstBtn = firstBtn ? firstBtn.cloneNode(true) : null;
   const newPrevBtn = prevBtn.cloneNode(true);
   const newNextBtn = nextBtn.cloneNode(true);
+  const newLastBtn = lastBtn ? lastBtn.cloneNode(true) : null;
   const newListContainer = listContainer.cloneNode(false); // Clone without children
 
+  if (firstBtn && newFirstBtn) firstBtn.parentNode.replaceChild(newFirstBtn, firstBtn);
   prevBtn.parentNode.replaceChild(newPrevBtn, prevBtn);
   nextBtn.parentNode.replaceChild(newNextBtn, nextBtn);
+  if (lastBtn && newLastBtn) lastBtn.parentNode.replaceChild(newLastBtn, lastBtn);
   listContainer.parentNode.replaceChild(newListContainer, listContainer);
 
   // Render page buttons
@@ -65,6 +76,14 @@ export function renderPagination({ container, currentPage, totalPages, onPageCha
     .join('');
 
   // Add event listeners
+  if (newFirstBtn) {
+    newFirstBtn.addEventListener('click', () => {
+      if (currentPage > 1) {
+        onPageChange(1);
+      }
+    });
+  }
+
   newPrevBtn.addEventListener('click', () => {
     if (currentPage > 1) {
       onPageChange(currentPage - 1);
@@ -76,6 +95,14 @@ export function renderPagination({ container, currentPage, totalPages, onPageCha
       onPageChange(currentPage + 1);
     }
   });
+
+  if (newLastBtn) {
+    newLastBtn.addEventListener('click', () => {
+      if (currentPage < totalPages) {
+        onPageChange(totalPages);
+      }
+    });
+  }
 
   newListContainer.addEventListener('click', event => {
     const pageBtn = event.target.closest('[data-page]');
