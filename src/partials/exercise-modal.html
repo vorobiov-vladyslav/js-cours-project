@@ -1,0 +1,46 @@
+<!-- Exercise Modal Backdrop -->
+<div class="modal-backdrop" id="exercise-modal" data-modal="exercise">
+  <div class="modal exercise-modal" role="dialog" aria-labelledby="exercise-modal-title">
+    <button class="btn-close" type="button" data-modal-close aria-label="Close modal">
+      <svg width="24" height="24">
+        <use href="./img/sprite.svg#icon-close"></use>
+      </svg>
+    </button>
+
+    <div class="exercise-modal__content">
+      <div class="exercise-modal__image">
+        <img src="" alt="" id="exercise-modal-image" loading="lazy" />
+      </div>
+
+      <div class="exercise-modal__info">
+        <div class="exercise-modal__header">
+          <h2 class="exercise-modal__title" id="exercise-modal-title"></h2>
+          <div class="exercise-modal__rating">
+            <span id="exercise-modal-rating">0.0</span>
+            <svg width="18" height="18">
+              <use href="./img/sprite.svg#icon-star"></use>
+            </svg>
+          </div>
+        </div>
+
+        <div class="exercise-modal__badges" id="exercise-modal-badges">
+          <!-- Badges will be inserted dynamically -->
+        </div>
+
+        <p class="exercise-modal__description" id="exercise-modal-description"></p>
+
+        <div class="exercise-modal__actions">
+          <button class="btn btn-primary" type="button" id="exercise-favorite-btn">
+            Add to favorites
+            <svg width="18" height="18">
+              <use href="./img/sprite.svg#icon-heart-outline"></use>
+            </svg>
+          </button>
+          <button class="btn btn-secondary" type="button" id="exercise-rating-btn">
+            Give a rating
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

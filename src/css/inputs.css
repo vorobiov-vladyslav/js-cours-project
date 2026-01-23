@@ -1,0 +1,238 @@
+/* Form Inputs */
+
+/* Base input styles */
+.input {
+  width: 100%;
+  padding: var(--spacing-lg);
+  font-family: inherit;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  color: var(--color-text-primary);
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.input:hover {
+  border-color: var(--color-text-secondary);
+}
+
+.input:focus {
+  border-color: var(--color-accent);
+}
+
+.input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Input with icon */
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-group .input {
+  padding-right: 48px;
+}
+
+.input-group .input-icon {
+  position: absolute;
+  right: var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
+
+.input-group .input-icon svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+}
+
+/* Search input */
+.search-input {
+  position: relative;
+  width: 100%;
+  max-width: 335px;
+}
+
+.search-input .input {
+  padding-left: var(--spacing-lg);
+  padding-right: 80px;
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.search-input .search-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.search-input .search-btn:hover {
+  color: var(--color-accent);
+}
+
+.search-input .search-btn svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+}
+
+.search-input .clear-btn {
+  position: absolute;
+  right: 44px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.search-input .clear-btn:hover {
+  color: var(--color-text-primary);
+}
+
+.search-input .clear-btn.visible {
+  display: flex;
+}
+
+.search-input .clear-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+}
+
+/* Textarea */
+.textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: var(--spacing-lg);
+  font-family: inherit;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  color: var(--color-text-primary);
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  outline: none;
+  resize: vertical;
+  transition: border-color var(--transition-fast);
+}
+
+.textarea::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.textarea:hover {
+  border-color: var(--color-text-secondary);
+}
+
+.textarea:focus {
+  border-color: var(--color-accent);
+}
+
+/* Email subscription input */
+.subscription-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  width: 100%;
+  max-width: 335px;
+}
+
+.subscription-form .input {
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+}
+
+.subscription-form .btn {
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .subscription-form {
+    flex-direction: row;
+    max-width: 400px;
+  }
+
+  .subscription-form .input {
+    flex: 1;
+  }
+
+  .subscription-form .btn {
+    width: auto;
+  }
+}
+
+/* Form field group */
+.form-group {
+  margin-bottom: var(--spacing-xl);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+}
+
+/* Error state */
+.input.error,
+.textarea.error {
+  border-color: #e74c3c;
+}
+
+.form-error {
+  margin-top: var(--spacing-xs);
+  font-size: var(--fs-xs);
+  color: #e74c3c;
+}
+
+/* Success state */
+.input.success,
+.textarea.success {
+  border-color: #2ecc71;
+}
+
+.form-success {
+  margin-top: var(--spacing-xs);
+  font-size: var(--fs-xs);
+  color: #2ecc71;
+}

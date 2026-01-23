@@ -1,0 +1,115 @@
+/* Favorites Page Styles */
+
+.favorites-section {
+  padding: var(--spacing-3xl) 0 var(--spacing-5xl);
+}
+
+.favorites-section__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.favorites-section__title {
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-bold);
+  margin: 0;
+}
+
+/* Favorites empty state */
+.favorites-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-6xl) var(--spacing-xl);
+  text-align: center;
+  background-color: var(--bg-card);
+  border-radius: var(--radius-xl);
+}
+
+.favorites-empty__icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--spacing-2xl);
+  color: var(--color-text-secondary);
+}
+
+.favorites-empty__icon svg {
+  width: 100%;
+  height: 100%;
+  stroke: currentColor;
+  fill: none;
+}
+
+.favorites-empty__title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-medium);
+  margin-bottom: var(--spacing-md);
+}
+
+.favorites-empty__text {
+  font-size: var(--fs-sm);
+  line-height: var(--lh-relaxed);
+  color: var(--color-text-secondary);
+  max-width: 400px;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.favorites-empty__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-medium);
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.favorites-empty__link:hover {
+  color: var(--color-accent-hover);
+}
+
+.favorites-empty__link svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+}
+
+/* Exercise card delete button on favorites page */
+.favorites-page .exercise-card__delete {
+  display: flex;
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+  .favorites-section {
+    padding: var(--spacing-4xl) 0 var(--spacing-6xl);
+  }
+
+  .favorites-section__title {
+    font-size: var(--fs-3xl);
+  }
+
+  .favorites-empty {
+    padding: var(--spacing-6xl);
+  }
+
+  .favorites-empty__icon {
+    width: 80px;
+    height: 80px;
+  }
+
+  .favorites-empty__title {
+    font-size: var(--fs-xl);
+  }
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1440px) {
+  .favorites-section__title {
+    font-size: var(--fs-4xl);
+  }
+}

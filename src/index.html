@@ -4,19 +4,114 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanilla App Template</title>
+    <meta name="description" content="YourEnergy - Fitness exercise catalog. Find workouts for every muscle group and achieve your fitness goals." />
+    <title>Your Energy - Fitness Exercises</title>
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <load src="./partials/header.html" icon-path="img/sprite.svg#logo" />
+    <load src="./partials/header.html" home-active="active" />
+    <load src="./partials/mobile-menu.html" home-active="active" />
 
     <main>
-      <!-- Loads the specified .html file -->
-      <load src="./partials/vite-promo.html" />
-      <load src="./partials/badges.html" />
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero__content">
+            <div class="hero__text">
+              <div class="hero__header">
+                <div class="hero__icon">
+                  <svg width="40" height="40">
+                    <use href="./img/sprite.svg#icon-sun"></use>
+                  </svg>
+                </div>
+                <h1 class="hero__title">
+                  Transforming your <em class="italic">body</em>, transforming your life
+                </h1>
+              </div>
+
+              <p class="hero__description">
+                At Your Energy, we believe that a healthy body and a strong mind go hand in hand.
+                Our mission is to help you achieve both, with expert guidance and a supportive community.
+              </p>
+
+              <div class="hero__hashtags">
+                <span class="hero__hashtag">#Sport</span>
+                <span class="hero__hashtag">#Healthy</span>
+                <span class="hero__hashtag">#Workout</span>
+                <span class="hero__hashtag">#Diet</span>
+              </div>
+            </div>
+
+            <div class="hero__image">
+              <img
+                src="./img/hero-woman.jpg"
+                alt="Woman doing plank exercise"
+                width="440"
+                height="440"
+                loading="eager"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Layout with Sidebar -->
+      <div class="container">
+        <div class="main-layout">
+          <!-- Main Content - Exercises Section -->
+          <section class="main-content exercises-section">
+            <div class="exercises-section__header">
+              <div class="exercises-section__title-row">
+                <h2 class="exercises-section__title">Exercises</h2>
+              </div>
+              <div class="filter-tabs" data-filter-tabs>
+                <button class="filter-tabs__btn active" data-filter="Muscles" type="button">Muscles</button>
+                <button class="filter-tabs__btn" data-filter="Body parts" type="button">Body parts</button>
+                <button class="filter-tabs__btn" data-filter="Equipment" type="button">Equipment</button>
+              </div>
+            </div>
+
+            <div id="exercises-content">
+              <!-- Categories/Exercises will be loaded here -->
+              <div class="exercises-section__loading">
+                <div class="exercises-section__spinner"></div>
+                <p>Loading...</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Sidebar -->
+          <aside class="main-sidebar sidebar">
+            <div id="quote-container">
+              <!-- Quote will be loaded here -->
+            </div>
+
+            <div class="info-card">
+              <p class="info-card__value">110 min</p>
+              <p class="info-card__label">
+                The World Health Organization recommends at least 110 minutes of moderate activity per week.
+              </p>
+            </div>
+
+            <div class="image-card">
+              <img
+                src="./img/sidebar-woman.jpg"
+                alt="Woman taking break from workout"
+                width="344"
+                height="240"
+                loading="lazy"
+              />
+            </div>
+          </aside>
+        </div>
+      </div>
     </main>
 
     <load src="./partials/footer.html" />
+
+    <!-- Modals -->
+    <load src="./partials/exercise-modal.html" />
+    <load src="./partials/rating-modal.html" />
 
     <script type="module" src="./main.js"></script>
   </body>

@@ -1,0 +1,73 @@
+/* Sidebar Styles */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+/* Hide sidebar on mobile */
+@media screen and (max-width: 767px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+  .sidebar {
+    display: flex;
+    gap: var(--spacing-lg);
+  }
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1440px) {
+  .sidebar {
+    gap: var(--spacing-xl);
+  }
+}
+
+/* Sidebar Quote Card */
+.sidebar .quote-card {
+  padding: var(--spacing-xl);
+}
+
+@media screen and (min-width: 1440px) {
+  .sidebar .quote-card {
+    padding: var(--spacing-2xl) var(--spacing-xl);
+  }
+}
+
+/* Sidebar Info Card (110 min) */
+.sidebar .info-card {
+  padding: var(--spacing-xl);
+}
+
+@media screen and (min-width: 1440px) {
+  .sidebar .info-card {
+    padding: var(--spacing-2xl) var(--spacing-xl);
+  }
+
+  .sidebar .info-card__value {
+    font-size: var(--fs-2xl);
+  }
+}
+
+/* Sidebar Image Card */
+.sidebar .image-card {
+  height: 100%;
+  min-height: 200px;
+}
+
+@media screen and (min-width: 768px) {
+  .sidebar .image-card {
+    min-height: 180px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .sidebar .image-card {
+    min-height: 240px;
+  }
+}

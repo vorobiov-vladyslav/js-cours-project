@@ -1,0 +1,40 @@
+<!-- Mobile Menu Backdrop -->
+<div class="mobile-menu-backdrop" data-menu-backdrop></div>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" data-menu>
+  <button class="mobile-menu__close" type="button" data-menu-close aria-label="Close menu">
+    <svg width="24" height="24">
+      <use href="./img/sprite.svg#icon-close"></use>
+    </svg>
+  </button>
+
+  <nav class="mobile-menu__nav">
+    <ul class="mobile-menu__list">
+      <li>
+        <a class="mobile-menu__link {=$home-active}" href="./index.html">Home</a>
+      </li>
+      <li>
+        <a class="mobile-menu__link {=$favorites-active}" href="./favorites.html">Favorites</a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="mobile-menu__socials">
+    <a class="mobile-menu__social" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg width="24" height="24">
+        <use href="./img/sprite.svg#icon-instagram"></use>
+      </svg>
+    </a>
+    <a class="mobile-menu__social" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <svg width="24" height="24">
+        <use href="./img/sprite.svg#icon-facebook"></use>
+      </svg>
+    </a>
+    <a class="mobile-menu__social" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+      <svg width="24" height="24">
+        <use href="./img/sprite.svg#icon-youtube"></use>
+      </svg>
+    </a>
+  </div>
+</div>

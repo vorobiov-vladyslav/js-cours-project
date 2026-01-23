@@ -1,0 +1,102 @@
+/* CSS Custom Properties - Design System */
+
+:root {
+  /* Colors - Primary */
+  --color-primary: #f4f4f4;
+  --color-primary-dark: #242424;
+  --color-accent: #f6b83d;
+  --color-accent-hover: #f9c964;
+
+  /* Colors - Text */
+  --color-text-primary: #f4f4f4;
+  --color-text-secondary: rgba(244, 244, 244, 0.5);
+  --color-text-dark: #242424;
+  --color-text-dark-secondary: rgba(36, 36, 36, 0.5);
+
+  /* Colors - Background */
+  --bg-dark: #242424;
+  --bg-light: #f4f4f4;
+  --bg-card: #1c1c1c;
+  --bg-modal: #1c1c1c;
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+  --bg-input: rgba(244, 244, 244, 0.03);
+
+  /* Colors - Border */
+  --border-color: rgba(244, 244, 244, 0.2);
+  --border-color-light: rgba(244, 244, 244, 0.1);
+  --border-color-accent: var(--color-accent);
+
+  /* Typography */
+  --font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Font Sizes */
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-base: 16px;
+  --fs-md: 18px;
+  --fs-lg: 20px;
+  --fs-xl: 24px;
+  --fs-2xl: 28px;
+  --fs-3xl: 32px;
+  --fs-4xl: 40px;
+  --fs-5xl: 48px;
+  --fs-hero: 64px;
+  --fs-hero-mobile: 36px;
+  --fs-hero-tablet: 48px;
+
+  /* Font Weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  /* Line Heights */
+  --lh-tight: 1.1;
+  --lh-snug: 1.2;
+  --lh-normal: 1.4;
+  --lh-relaxed: 1.5;
+  --lh-loose: 1.75;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+  --spacing-3xl: 32px;
+  --spacing-4xl: 40px;
+  --spacing-5xl: 48px;
+  --spacing-6xl: 64px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 15px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-full: 50%;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+  --shadow-xl: 0 12px 24px rgba(0, 0, 0, 0.2);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Container */
+  --container-mobile: 335px;
+  --container-tablet: 704px;
+  --container-desktop: 1240px;
+
+  /* Z-index */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-tooltip: 600;
+}

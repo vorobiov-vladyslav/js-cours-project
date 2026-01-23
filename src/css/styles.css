@@ -1,18 +1,35 @@
 /**
   |============================
+  | YourEnergy - Master Stylesheet
   | include css partials with
   | default @import url()
   |============================
 */
-/* Common styles */
+
+/* Design System */
+@import url('./variables.css');
+@import url('./typography.css');
+
+/* Base Styles */
 @import url('./reset.css');
 @import url('./base.css');
 @import url('./container.css');
 @import url('./animations.css');
 
-/* Sections style */
+/* Components */
+@import url('./buttons.css');
+@import url('./inputs.css');
+@import url('./cards.css');
+@import url('./modal.css');
+@import url('./pagination.css');
+
+/* Layout */
 @import url('./header.css');
-@import url('./vite-promo.css');
-@import url('./badges.css');
-@import url('./back-link.css');
 @import url('./footer.css');
+@import url('./menu.css');
+@import url('./sidebar.css');
+
+/* Sections */
+@import url('./hero.css');
+@import url('./exercises.css');
+@import url('./favorites.css');

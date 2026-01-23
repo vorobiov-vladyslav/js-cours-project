@@ -1,0 +1,137 @@
+/* Mobile Menu Styles */
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 250px;
+  height: 100vh;
+  padding: var(--spacing-xl);
+  background-color: var(--color-accent);
+  transform: translateX(100%);
+  transition: transform var(--transition-base);
+}
+
+.mobile-menu.is-open {
+  transform: translateX(0);
+}
+
+/* Menu backdrop */
+.mobile-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--z-modal) - 1);
+  background-color: var(--bg-overlay);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-base), visibility var(--transition-base);
+}
+
+.mobile-menu-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Menu close button */
+.mobile-menu__close {
+  align-self: flex-end;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--color-text-dark);
+  cursor: pointer;
+  transition: transform var(--transition-fast);
+}
+
+.mobile-menu__close:hover {
+  transform: rotate(90deg);
+}
+
+.mobile-menu__close svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+}
+
+/* Menu navigation */
+.mobile-menu__nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mobile-menu__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.mobile-menu__link {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-dark);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.mobile-menu__link:hover,
+.mobile-menu__link.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Menu socials */
+.mobile-menu__socials {
+  display: flex;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-xl);
+  border-top: 1px solid rgba(36, 36, 36, 0.2);
+}
+
+.mobile-menu__social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: var(--color-text-dark);
+  transition: transform var(--transition-fast);
+}
+
+.mobile-menu__social:hover {
+  transform: scale(1.1);
+}
+
+.mobile-menu__social svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+/* Hide menu on tablet and desktop */
+@media screen and (min-width: 768px) {
+  .mobile-menu,
+  .mobile-menu-backdrop {
+    display: none;
+  }
+
+  /* Burger button hidden on larger screens */
+  .header__burger {
+    display: none;
+  }
+}
+
+/* Body scroll lock when menu is open */
+body.menu-open {
+  overflow: hidden;
+}

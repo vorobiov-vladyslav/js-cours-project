@@ -1,0 +1,104 @@
+/* Pagination Styles */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-3xl);
+}
+
+.pagination__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-family: inherit;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-secondary);
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: color var(--transition-fast),
+              border-color var(--transition-fast),
+              background-color var(--transition-fast);
+}
+
+.pagination__btn:hover:not(:disabled) {
+  color: var(--color-text-primary);
+  border-color: var(--color-text-secondary);
+}
+
+.pagination__btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pagination__btn.active {
+  color: var(--color-text-dark);
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* Arrow buttons */
+.pagination__arrow {
+  color: var(--color-text-primary);
+}
+
+.pagination__arrow svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+}
+
+/* Page numbers */
+.pagination__pages {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+/* Dots/ellipsis */
+.pagination__dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: var(--color-text-secondary);
+  font-size: var(--fs-base);
+}
+
+/* Compact pagination on mobile */
+@media screen and (max-width: 767px) {
+  .pagination {
+    gap: var(--spacing-xs);
+  }
+
+  .pagination__btn {
+    min-width: 32px;
+    height: 32px;
+    font-size: var(--fs-sm);
+  }
+
+  .pagination__dots {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Hide some page numbers on very small screens */
+  .pagination__btn.hide-mobile {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .pagination {
+    gap: var(--spacing-md);
+  }
+}

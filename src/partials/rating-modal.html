@@ -1,0 +1,63 @@
+<!-- Rating Modal Backdrop -->
+<div class="modal-backdrop" id="rating-modal" data-modal="rating">
+  <div class="modal rating-modal" role="dialog" aria-labelledby="rating-modal-title">
+    <button class="btn-close" type="button" data-modal-close aria-label="Close modal">
+      <svg width="24" height="24">
+        <use href="./img/sprite.svg#icon-close"></use>
+      </svg>
+    </button>
+
+    <h2 class="rating-modal__title" id="rating-modal-title">Rating</h2>
+
+    <div class="rating-modal__stars" id="rating-stars">
+      <button class="rating-modal__star" type="button" data-rating="1" aria-label="1 star">
+        <svg width="24" height="24">
+          <use href="./img/sprite.svg#icon-star"></use>
+        </svg>
+      </button>
+      <button class="rating-modal__star" type="button" data-rating="2" aria-label="2 stars">
+        <svg width="24" height="24">
+          <use href="./img/sprite.svg#icon-star"></use>
+        </svg>
+      </button>
+      <button class="rating-modal__star" type="button" data-rating="3" aria-label="3 stars">
+        <svg width="24" height="24">
+          <use href="./img/sprite.svg#icon-star"></use>
+        </svg>
+      </button>
+      <button class="rating-modal__star" type="button" data-rating="4" aria-label="4 stars">
+        <svg width="24" height="24">
+          <use href="./img/sprite.svg#icon-star"></use>
+        </svg>
+      </button>
+      <button class="rating-modal__star" type="button" data-rating="5" aria-label="5 stars">
+        <svg width="24" height="24">
+          <use href="./img/sprite.svg#icon-star"></use>
+        </svg>
+      </button>
+    </div>
+
+    <form class="rating-modal__form" id="rating-form">
+      <input type="hidden" name="exerciseId" id="rating-exercise-id" />
+      <input type="hidden" name="rate" id="rating-value" value="0" />
+
+      <input
+        class="input"
+        type="email"
+        name="email"
+        placeholder="Email"
+        required
+      />
+
+      <textarea
+        class="textarea"
+        name="review"
+        placeholder="Your comment"
+        rows="4"
+        required
+      ></textarea>
+
+      <button class="btn btn-primary" type="submit">Send</button>
+    </form>
+  </div>
+</div>
